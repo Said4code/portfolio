@@ -1,0 +1,33 @@
+body{
+    Background-color: rgb(21, 21, 21);
+}
+hr{
+    border-top: dotted 2px;
+    border-bottom: dotted 2px;
+    color: aqua;
+}
+h1{
+    color: aqua;
+    font-weight: bold;
+    text-align: center;
+}
+p,li{
+    text-align: center;
+    color: rgb(0, 255, 123);
+    list-style-type: none;
+    position: relative;
+    left: -20px;
+}
+h3{
+    color: rgb(0, 157, 255);
+    text-align: center;
+}
+.a, .b{
+    position: relative;
+    left: -5px;
+}
+#aa{
+    border: 3px solid;
+    padding: 10px;
+    box-shadow: 5px 10px 8px #2e2e2e;
+}
